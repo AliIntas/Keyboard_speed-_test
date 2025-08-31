@@ -1,0 +1,123 @@
+html,
+body {
+  height: 100%; /* Tam ekran yüksekliği */
+  margin: 0; /* Varsayılan boşlukları kaldır */
+  padding: 0;
+  background-color: #f1f0e8; /* '#' eklendi */
+}
+
+/* HEADER */
+.header {
+  height: 62px;
+  background-color: #b3c8cf;
+  border-bottom-right-radius: 25px;
+  border-bottom-left-radius: 25px;
+  display: flex;
+  justify-content: left; /* yatay hizalama */
+  align-items: flex-start; /* dikey hizalama */
+  padding: 18px 18px;
+  position: relative;
+  z-index: 10;
+  box-shadow: 3px 3px lightblue;
+}
+
+/* Leaderboard kutusu ortada olacak (varsa) */
+.leaderboard {
+  width: 300px;
+  cursor: pointer;
+  transition: all 0.7s ease;
+  margin: 0;
+}
+
+.score-content {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.7s ease;
+}
+
+.leaderboard:hover .score-content,
+.leaderboard.active .score-content {
+  opacity: 1;
+  max-height: 400px;
+}
+
+/* MAIN CONTENT */
+.mainContent {
+  flex-direction: column; /* Alt altla sıralansın */
+  display: flex;
+  /*justify-content: center;   Yatay ortalama */
+  margin-top: 40px;
+  align-items: center; /*içeriği sola yaslar (düzeltme) */
+  min-height: 100vh; /*   Ekranın tamamı kadar yükseklik */
+}
+
+.centerWrapper {
+  display: flex;
+  flex-direction: column; /* Üst üste sıralama */
+  align-items: center; /* Ortada tutma */
+}
+
+.rapid {
+  font-family: serif;
+  background-color: #b3c8cf;
+  border-radius: 15px;
+  width: 275px;
+  height: 65px;
+  text-align: center;
+  padding-top: 3px;
+  font-size: 28px;
+  color: #222;
+}
+
+.game {
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  box-shadow: 6px 6px lightblue;
+  width: 650px; /* sabit genişlik ile görünürlük garanti */
+  height: 250px;
+  background-color: #b3c8cf;
+  margin: 0;
+}
+
+.keyboardInput {
+  background-color: #b3c8cf;
+  border-radius: 0 0 25px 25px;
+  width: 450px;
+  height: 50px; /* daha anlamlı yükseklik */
+  margin-left: 00px; /* margin kaldırıldı */
+  box-shadow: 6px 6px lightblue;
+   
+  display: flex; /*flex aktif */
+  align-items: center; /*  dikey ortalama */
+  justify-content: center; /*  yatay ortalama*/
+}
+#typing{
+  width: 420px;
+}
+
+
+
+.timer {
+  border-radius: 0 0 25px 25px;
+  background-color: #b3c8cf;
+  margin-left: 50px;
+  width: 145px;
+  height: 50px;
+  box-shadow: 6px 6px lightblue;
+  display: flex; /*flex aktif */
+  align-items: center; /*  dikey ortalama */
+  justify-content: center; /*  yatay ortalama*/
+  font-weight: 700;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.stats-wrap .stat-correct {
+  color: #198754; /* Bootstrap yeşil */
+}
+
+.stats-wrap .stat-wrong {
+  color: #dc3545; /* Bootstrap kırmızı */
+}
